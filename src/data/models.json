@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T12:49:07.048Z",
+  "updatedAt": "2026-11-29T13:06:26.724Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 476,
+  "totalRawModels": 475,
   "models": [
     {
       "id": "google/gemini-4-neon",
@@ -906,9 +906,9 @@
       "providerKey": "moonshotai",
       "provider": "Moonshot",
       "openWeight": true,
-      "inputPerM": 0.24,
-      "outputPerM": 8.4,
-      "blendedPerM": 2.28,
+      "inputPerM": 0.253,
+      "outputPerM": 8.8,
+      "blendedPerM": 2.39,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1792778188,
