@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:24:32.121Z",
+  "updatedAt": "2026-12-03T03:34:55.734Z",
   "source": "OpenRouter Public Pricing API",
   "totalRawModels": 469,
   "models": [
@@ -196,6 +196,22 @@
       "description": "GPT-6.1 Terra is the mid-tier model in OpenAI's GPT-6.1 series, priced below GPT-6.1 Sol. It is suited for everyday agentic, coding, and writing work, is particularly strong at understanding screenshots..."
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "slug": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+      "providerKey": "deepseek",
+      "provider": "DeepSeek",
+      "openWeight": true,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "blendedPerM": 0.525,
+      "contextLength": 1048576,
+      "tier": "budget",
+      "created": 1792225624,
+      "priority": 1,
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name. V4.1 Flash is a sparse mixture-of-experts model..."
+    },
+    {
       "id": "google/gemini-4-argon",
       "slug": "google-gemini-4-argon",
       "name": "Gemini 4 Argon",
@@ -347,8 +363,8 @@
       "provider": "DeepSeek",
       "openWeight": true,
       "inputPerM": 0.051,
-      "outputPerM": 0.567,
-      "blendedPerM": 0.18,
+      "outputPerM": 0.48,
+      "blendedPerM": 0.158,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1789021285,
@@ -458,9 +474,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.745,
-      "outputPerM": 1.5,
-      "blendedPerM": 0.934,
+      "inputPerM": 0.888,
+      "outputPerM": 1.51,
+      "blendedPerM": 1.04,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1777000679,
@@ -498,22 +514,6 @@
       "created": 1764594642,
       "priority": 1,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance."
-    },
-    {
-      "id": "deepseek/deepseek-v3.2-exp",
-      "slug": "deepseek-deepseek-v3-2-exp",
-      "name": "DeepSeek V3.2 Exp",
-      "providerKey": "deepseek",
-      "provider": "DeepSeek",
-      "openWeight": true,
-      "inputPerM": 0.27,
-      "outputPerM": 0.41,
-      "blendedPerM": 0.305,
-      "contextLength": 163840,
-      "tier": "budget",
-      "created": 1759150481,
-      "priority": 1,
-      "description": "DeepSeek-V3.2-Exp is an experimental large language model released by DeepSeek as an intermediate step between V3.1 and future architectures."
     },
     {
       "id": "qwen/qwen4-max",
@@ -884,6 +884,22 @@
       "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,..."
     },
     {
+      "id": "z-ai/glm-5.4",
+      "slug": "z-ai-glm-5-4",
+      "name": "GLM 5.4",
+      "providerKey": "z-ai",
+      "provider": "Z.AI",
+      "openWeight": true,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
+      "blendedPerM": 2.15,
+      "contextLength": 1048576,
+      "tier": "balanced",
+      "created": 1796186836,
+      "priority": 3,
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
+    },
+    {
       "id": "amazon/ergo-1.0",
       "slug": "amazon-ergo-1-0",
       "name": "Amazon Ergo",
@@ -938,9 +954,9 @@
       "providerKey": "minimax",
       "provider": "MiniMax",
       "openWeight": true,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
-      "blendedPerM": 0.131,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
+      "blendedPerM": 0.262,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1792379569,
@@ -978,22 +994,6 @@
       "created": 1790102896,
       "priority": 3,
       "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured..."
-    },
-    {
-      "id": "z-ai/glm-5.3-flashx",
-      "slug": "z-ai-glm-5-3-flashx",
-      "name": "GLM 5.3 FlashX",
-      "providerKey": "z-ai",
-      "provider": "Z.AI",
-      "openWeight": true,
-      "inputPerM": 0.37,
-      "outputPerM": 1.25,
-      "blendedPerM": 0.59,
-      "contextLength": 1048576,
-      "tier": "budget",
-      "created": 1789744020,
-      "priority": 3,
-      "description": "GLM-5.3-FlashX is the high-speed variant of Z.ai's GLM-5.3-Flash, a native multimodal model delivering inference speeds of up to 200 tokens/s. Built on the same hybrid sparse and linear attention architecture..."
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -1182,16 +1182,16 @@
       "title": "GPT-6.2 Astra Pro vs Gemini 4 Hydrogen"
     },
     {
+      "slug": "openai-gpt-6-2-astra-pro-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "openai-gpt-6-2-astra-pro",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "GPT-6.2 Astra Pro vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-pro-vs-deepseek-deepseek-v4-1-flash",
       "modelA": "openai-gpt-6-2-astra-pro",
       "modelB": "deepseek-deepseek-v4-1-flash",
       "title": "GPT-6.2 Astra Pro vs DeepSeek V4.1 Flash"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-pro-vs-deepseek-deepseek-v4-flash-vision-exp",
-      "modelA": "openai-gpt-6-2-astra-pro",
-      "modelB": "deepseek-deepseek-v4-flash-vision-exp",
-      "title": "GPT-6.2 Astra Pro vs DeepSeek V4 Flash Vision Exp"
     },
     {
       "slug": "openai-gpt-6-2-astra-pro-vs-x-ai-grok-4-7",
@@ -1266,16 +1266,16 @@
       "title": "GPT-6.2 Astra vs Gemini 4 Hydrogen"
     },
     {
+      "slug": "openai-gpt-6-2-astra-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "openai-gpt-6-2-astra",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "GPT-6.2 Astra vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-vs-deepseek-deepseek-v4-1-flash",
       "modelA": "openai-gpt-6-2-astra",
       "modelB": "deepseek-deepseek-v4-1-flash",
       "title": "GPT-6.2 Astra vs DeepSeek V4.1 Flash"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-deepseek-deepseek-v4-flash-vision-exp",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "deepseek-deepseek-v4-flash-vision-exp",
-      "title": "GPT-6.2 Astra vs DeepSeek V4 Flash Vision Exp"
     },
     {
       "slug": "openai-gpt-6-2-astra-vs-x-ai-grok-4-7",
@@ -1338,16 +1338,16 @@
       "title": "Claude Fable 5.2 vs Gemini 4 Hydrogen"
     },
     {
+      "slug": "anthropic-claude-fable-5-2-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "anthropic-claude-fable-5-2",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "Claude Fable 5.2 vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
       "slug": "anthropic-claude-fable-5-2-vs-deepseek-deepseek-v4-1-flash",
       "modelA": "anthropic-claude-fable-5-2",
       "modelB": "deepseek-deepseek-v4-1-flash",
       "title": "Claude Fable 5.2 vs DeepSeek V4.1 Flash"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-deepseek-deepseek-v4-flash-vision-exp",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "deepseek-deepseek-v4-flash-vision-exp",
-      "title": "Claude Fable 5.2 vs DeepSeek V4 Flash Vision Exp"
     },
     {
       "slug": "anthropic-claude-fable-5-2-vs-x-ai-grok-4-7",
@@ -1410,16 +1410,16 @@
       "title": "Claude Haiku 5.5 vs Gemini 4 Hydrogen"
     },
     {
+      "slug": "anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "anthropic-claude-haiku-5-5",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "Claude Haiku 5.5 vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
       "slug": "anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v4-1-flash",
       "modelA": "anthropic-claude-haiku-5-5",
       "modelB": "deepseek-deepseek-v4-1-flash",
       "title": "Claude Haiku 5.5 vs DeepSeek V4.1 Flash"
-    },
-    {
-      "slug": "anthropic-claude-haiku-5-5-vs-deepseek-deepseek-v4-flash-vision-exp",
-      "modelA": "anthropic-claude-haiku-5-5",
-      "modelB": "deepseek-deepseek-v4-flash-vision-exp",
-      "title": "Claude Haiku 5.5 vs DeepSeek V4 Flash Vision Exp"
     },
     {
       "slug": "anthropic-claude-haiku-5-5-vs-x-ai-grok-4-7",
