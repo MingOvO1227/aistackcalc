@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T03:34:55.734Z",
+  "updatedAt": "2026-12-04T05:03:59.517Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 469,
+  "totalRawModels": 468,
   "models": [
     {
       "id": "google/gemini-4-neon",
@@ -474,9 +474,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.888,
+      "inputPerM": 0.89,
       "outputPerM": 1.51,
-      "blendedPerM": 1.04,
+      "blendedPerM": 1.05,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1777000679,
@@ -884,6 +884,22 @@
       "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,..."
     },
     {
+      "id": "minimax/minimax-m4",
+      "slug": "minimax-minimax-m4",
+      "name": "MiniMax M4",
+      "providerKey": "minimax",
+      "provider": "MiniMax",
+      "openWeight": true,
+      "inputPerM": 0.8,
+      "outputPerM": 3.1,
+      "blendedPerM": 1.38,
+      "contextLength": 1000000,
+      "tier": "balanced",
+      "created": 1796311489,
+      "priority": 3,
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters."
+    },
+    {
       "id": "z-ai/glm-5.4",
       "slug": "z-ai-glm-5-4",
       "name": "GLM 5.4",
@@ -1042,22 +1058,6 @@
       "created": 1780245374,
       "priority": 3,
       "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,..."
-    },
-    {
-      "id": "minimax/minimax-m2.7",
-      "slug": "minimax-minimax-m2-7",
-      "name": "MiniMax M2.7",
-      "providerKey": "minimax",
-      "provider": "MiniMax",
-      "openWeight": true,
-      "inputPerM": 0.6,
-      "outputPerM": 1.8,
-      "blendedPerM": 0.9,
-      "contextLength": 196608,
-      "tier": "balanced",
-      "created": 1773836697,
-      "priority": 3,
-      "description": "MiniMax-M2.7 is a next-generation large language model designed for autonomous, real-world productivity and continuous improvement."
     },
     {
       "id": "amazon/nova-2-lite-v1",
