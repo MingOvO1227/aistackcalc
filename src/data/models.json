@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T14:54:57.638Z",
+  "updatedAt": "2026-12-08T15:18:21.501Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 464,
+  "totalRawModels": 471,
   "models": [
     {
       "id": "google/gemini-4-neon",
@@ -474,8 +474,8 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.838,
-      "outputPerM": 1.52,
+      "inputPerM": 0.828,
+      "outputPerM": 1.54,
       "blendedPerM": 1.01,
       "contextLength": 1048576,
       "tier": "balanced",
@@ -514,6 +514,22 @@
       "created": 1764594642,
       "priority": 1,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "slug": "qwen-qwen4-35b-a3b-tee",
+      "name": "Qwen4 35B A3B (TEE)",
+      "providerKey": "qwen",
+      "provider": "Qwen",
+      "openWeight": true,
+      "inputPerM": 0.039,
+      "outputPerM": 0.29,
+      "blendedPerM": 0.102,
+      "contextLength": 1048576,
+      "tier": "budget",
+      "created": 1796350868,
+      "priority": 2,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and..."
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -618,30 +634,14 @@
       "providerKey": "qwen",
       "provider": "Qwen",
       "openWeight": true,
-      "inputPerM": 0.15,
-      "outputPerM": 0.47,
-      "blendedPerM": 0.23,
+      "inputPerM": 0.113,
+      "outputPerM": 0.382,
+      "blendedPerM": 0.18,
       "contextLength": 1000000,
       "tier": "budget",
       "created": 1787773060,
       "priority": 2,
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and…"
-    },
-    {
-      "id": "qwen/qwen3.8-27b",
-      "slug": "qwen-qwen3-8-27b",
-      "name": "Qwen3.8 27B",
-      "providerKey": "qwen",
-      "provider": "Qwen",
-      "openWeight": true,
-      "inputPerM": 0.06,
-      "outputPerM": 1.96,
-      "blendedPerM": 0.535,
-      "contextLength": 1024000,
-      "tier": "budget",
-      "created": 1786722910,
-      "priority": 2,
-      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be..."
     },
     {
       "id": "x-ai/grok-4.6",
@@ -733,7 +733,7 @@
       "inputPerM": 0.075,
       "outputPerM": 0.2,
       "blendedPerM": 0.106,
-      "contextLength": 256000,
+      "contextLength": 131072,
       "tier": "budget",
       "created": 1750443016,
       "priority": 2,
@@ -900,6 +900,22 @@
       "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
     },
     {
+      "id": "amazon/ergo-1.0:tee",
+      "slug": "amazon-ergo-1-0-tee",
+      "name": "Amazon Ergo (TEE)",
+      "providerKey": "amazon",
+      "provider": "Amazon Nova",
+      "openWeight": false,
+      "inputPerM": 0.765,
+      "outputPerM": 2.39,
+      "blendedPerM": 1.17,
+      "contextLength": 1048576,
+      "tier": "balanced",
+      "created": 1796147413,
+      "priority": 3,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
+    },
+    {
       "id": "amazon/ergo-1.0",
       "slug": "amazon-ergo-1-0",
       "name": "Amazon Ergo",
@@ -954,9 +970,9 @@
       "providerKey": "minimax",
       "provider": "MiniMax",
       "openWeight": true,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
-      "blendedPerM": 0.262,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
+      "blendedPerM": 0.131,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1792379569,
@@ -1058,22 +1074,6 @@
       "created": 1764696672,
       "priority": 3,
       "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing..."
-    },
-    {
-      "id": "amazon/nova-premier-v1",
-      "slug": "amazon-nova-premier-v1",
-      "name": "Nova Premier 1.0",
-      "providerKey": "amazon",
-      "provider": "Amazon Nova",
-      "openWeight": false,
-      "inputPerM": 2.5,
-      "outputPerM": 12.5,
-      "blendedPerM": 5,
-      "contextLength": 1000000,
-      "tier": "flagship",
-      "created": 1761950332,
-      "priority": 3,
-      "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models."
     },
     {
       "id": "perplexity/sonar-pro-search",
@@ -1190,16 +1190,16 @@
       "title": "GPT-6.2 Astra Pro vs Grok 4.6"
     },
     {
+      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "openai-gpt-6-2-astra-pro",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B (TEE)"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b",
       "modelA": "openai-gpt-6-2-astra-pro",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-max",
-      "modelA": "openai-gpt-6-2-astra-pro",
-      "modelB": "qwen-qwen4-max",
-      "title": "GPT-6.2 Astra Pro vs Qwen4 Max"
     },
     {
       "slug": "openai-gpt-6-2-astra-pro-vs-meta-llama-llama-4-maverick",
@@ -1274,16 +1274,16 @@
       "title": "GPT-6.2 Astra vs Grok 4.6"
     },
     {
+      "slug": "openai-gpt-6-2-astra-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "openai-gpt-6-2-astra",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "GPT-6.2 Astra vs Qwen4 35B A3B (TEE)"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-vs-qwen-qwen4-35b-a3b",
       "modelA": "openai-gpt-6-2-astra",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "GPT-6.2 Astra vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-qwen-qwen4-max",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "qwen-qwen4-max",
-      "title": "GPT-6.2 Astra vs Qwen4 Max"
     },
     {
       "slug": "openai-gpt-6-2-astra-vs-meta-llama-llama-4-maverick",
@@ -1346,16 +1346,16 @@
       "title": "Claude Fable 5.2 vs Grok 4.6"
     },
     {
+      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "anthropic-claude-fable-5-2",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "Claude Fable 5.2 vs Qwen4 35B A3B (TEE)"
+    },
+    {
       "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b",
       "modelA": "anthropic-claude-fable-5-2",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "Claude Fable 5.2 vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-max",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "qwen-qwen4-max",
-      "title": "Claude Fable 5.2 vs Qwen4 Max"
     },
     {
       "slug": "anthropic-claude-fable-5-2-vs-meta-llama-llama-4-maverick",
@@ -1418,16 +1418,16 @@
       "title": "Claude Mythos 5.2 vs Grok 4.6"
     },
     {
+      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "anthropic-claude-mythos-5-2",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "Claude Mythos 5.2 vs Qwen4 35B A3B (TEE)"
+    },
+    {
       "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b",
       "modelA": "anthropic-claude-mythos-5-2",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "Claude Mythos 5.2 vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-max",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "qwen-qwen4-max",
-      "title": "Claude Mythos 5.2 vs Qwen4 Max"
     }
   ]
 }
