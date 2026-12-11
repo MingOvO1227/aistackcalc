@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-10T19:24:36.376Z",
+  "updatedAt": "2026-12-11T20:37:25.547Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 474,
+  "totalRawModels": 466,
   "models": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "slug": "openai-gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "providerKey": "openai",
+      "provider": "OpenAI",
+      "openWeight": false,
+      "inputPerM": 8,
+      "outputPerM": 40,
+      "blendedPerM": 16,
+      "contextLength": 1050000,
+      "tier": "flagship",
+      "created": 1796996550,
+      "priority": 1,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,..."
+    },
     {
       "id": "google/gemini-nano-banana-3",
       "slug": "google-gemini-nano-banana-3",
@@ -388,22 +404,6 @@
       "description": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade. It is especially strong at building features, fixing bugs, and producing..."
     },
     {
-      "id": "openai/gpt-6-luna-pro",
-      "slug": "openai-gpt-6-luna-pro",
-      "name": "GPT-6 Luna Pro",
-      "providerKey": "openai",
-      "provider": "OpenAI",
-      "openWeight": false,
-      "inputPerM": 0.1,
-      "outputPerM": 0.5,
-      "blendedPerM": 0.2,
-      "contextLength": 1050000,
-      "tier": "budget",
-      "created": 1790100791,
-      "priority": 1,
-      "description": "GPT-6 Luna Pro is the same underlying model as GPT-6 Luna, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more..."
-    },
-    {
       "id": "anthropic/claude-opus-5.5",
       "slug": "anthropic-claude-opus-5-5",
       "name": "Claude Opus 5.5",
@@ -426,9 +426,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.12,
+      "inputPerM": 0.05,
       "outputPerM": 0.48,
-      "blendedPerM": 0.21,
+      "blendedPerM": 0.158,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1789021285,
@@ -474,9 +474,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.715,
+      "inputPerM": 0.553,
       "outputPerM": 1.54,
-      "blendedPerM": 0.921,
+      "blendedPerM": 0.8,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1777000679,
@@ -1142,6 +1142,90 @@
   ],
   "comparisons": [
     {
+      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-fable-5-2",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "anthropic-claude-fable-5-2",
+      "title": "GPT-6.3 Astra vs Claude Fable 5.2"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-mythos-5-2",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "anthropic-claude-mythos-5-2",
+      "title": "GPT-6.3 Astra vs Claude Mythos 5.2"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-google-gemini-nano-banana-3",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "google-gemini-nano-banana-3",
+      "title": "GPT-6.3 Astra vs Nano Banana 3"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-google-gemini-4-neon",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "google-gemini-4-neon",
+      "title": "GPT-6.3 Astra vs Gemini 4 Neon"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "GPT-6.3 Astra vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-deepseek-deepseek-v4-1-flash",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "deepseek-deepseek-v4-1-flash",
+      "title": "GPT-6.3 Astra vs DeepSeek V4.1 Flash"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-x-ai-grok-4-7",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "x-ai-grok-4-7",
+      "title": "GPT-6.3 Astra vs Grok 4.7"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-x-ai-grok-4-6",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "x-ai-grok-4-6",
+      "title": "GPT-6.3 Astra vs Grok 4.6"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-qwen-qwen4-35b-a3b",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "qwen-qwen4-35b-a3b",
+      "title": "GPT-6.3 Astra vs Qwen4 35B A3B"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "GPT-6.3 Astra vs Qwen4 35B A3B (TEE)"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-meta-llama-llama-4-maverick",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "meta-llama-llama-4-maverick",
+      "title": "GPT-6.3 Astra vs Llama 4 Maverick"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-meta-llama-llama-4-scout",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "meta-llama-llama-4-scout",
+      "title": "GPT-6.3 Astra vs Llama 4 Scout"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-mistralai-mistral-large-4-0",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "mistralai-mistral-large-4-0",
+      "title": "GPT-6.3 Astra vs Mistral Large 4"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-mistralai-mistral-medium-3-5",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "mistralai-mistral-medium-3-5",
+      "title": "GPT-6.3 Astra vs Mistral Medium 3.5"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-pro-vs-anthropic-claude-fable-5-2",
       "modelA": "openai-gpt-6-2-astra-pro",
       "modelB": "anthropic-claude-fable-5-2",
@@ -1224,90 +1308,6 @@
       "modelA": "openai-gpt-6-2-astra-pro",
       "modelB": "mistralai-mistral-medium-3-5",
       "title": "GPT-6.2 Astra Pro vs Mistral Medium 3.5"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-anthropic-claude-fable-5-2",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "anthropic-claude-fable-5-2",
-      "title": "GPT-6.2 Astra vs Claude Fable 5.2"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-anthropic-claude-mythos-5-2",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "anthropic-claude-mythos-5-2",
-      "title": "GPT-6.2 Astra vs Claude Mythos 5.2"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-google-gemini-nano-banana-3",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "google-gemini-nano-banana-3",
-      "title": "GPT-6.2 Astra vs Nano Banana 3"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-google-gemini-4-neon",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "google-gemini-4-neon",
-      "title": "GPT-6.2 Astra vs Gemini 4 Neon"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-deepseek-deepseek-v4-1-flash-1017-tee",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "title": "GPT-6.2 Astra vs DeepSeek V4.1 Flash 1017 (TEE)"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-deepseek-deepseek-v4-1-flash",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "deepseek-deepseek-v4-1-flash",
-      "title": "GPT-6.2 Astra vs DeepSeek V4.1 Flash"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-x-ai-grok-4-7",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "x-ai-grok-4-7",
-      "title": "GPT-6.2 Astra vs Grok 4.7"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-x-ai-grok-4-6",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "x-ai-grok-4-6",
-      "title": "GPT-6.2 Astra vs Grok 4.6"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-qwen-qwen4-35b-a3b",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "qwen-qwen4-35b-a3b",
-      "title": "GPT-6.2 Astra vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "GPT-6.2 Astra vs Qwen4 35B A3B (TEE)"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-meta-llama-llama-4-maverick",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "meta-llama-llama-4-maverick",
-      "title": "GPT-6.2 Astra vs Llama 4 Maverick"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-meta-llama-llama-4-scout",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "meta-llama-llama-4-scout",
-      "title": "GPT-6.2 Astra vs Llama 4 Scout"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-mistralai-mistral-large-4-0",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "mistralai-mistral-large-4-0",
-      "title": "GPT-6.2 Astra vs Mistral Large 4"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-vs-mistralai-mistral-medium-3-5",
-      "modelA": "openai-gpt-6-2-astra",
-      "modelB": "mistralai-mistral-medium-3-5",
-      "title": "GPT-6.2 Astra vs Mistral Medium 3.5"
     },
     {
       "slug": "anthropic-claude-fable-5-2-vs-google-gemini-nano-banana-3",
