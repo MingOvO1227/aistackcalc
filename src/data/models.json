@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:25:09.463Z",
+  "updatedAt": "2026-12-13T18:55:48.657Z",
   "source": "OpenRouter Public Pricing API",
   "totalRawModels": 466,
   "models": [
@@ -426,9 +426,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.15,
-      "outputPerM": 0.2,
-      "blendedPerM": 0.162,
+      "inputPerM": 0.14,
+      "outputPerM": 0.42,
+      "blendedPerM": 0.21,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1789021285,
