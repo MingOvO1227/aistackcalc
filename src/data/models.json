@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T20:36:01.327Z",
+  "updatedAt": "2026-12-16T00:07:55.111Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 469,
+  "totalRawModels": 472,
   "models": [
     {
       "id": "openai/gpt-6.3-astra",
@@ -474,9 +474,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.762,
-      "outputPerM": 1.56,
-      "blendedPerM": 0.962,
+      "inputPerM": 0.622,
+      "outputPerM": 1.5,
+      "blendedPerM": 0.842,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1777000679,
@@ -514,6 +514,22 @@
       "created": 1764594642,
       "priority": 1,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance."
+    },
+    {
+      "id": "qwen/qwen3.8-flash-next",
+      "slug": "qwen-qwen3-8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "providerKey": "qwen",
+      "provider": "Qwen",
+      "openWeight": true,
+      "inputPerM": 0.15,
+      "outputPerM": 0.5,
+      "blendedPerM": 0.238,
+      "contextLength": 262144,
+      "tier": "budget",
+      "created": 1797366751,
+      "priority": 2,
+      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native..."
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -626,22 +642,6 @@
       "created": 1789959954,
       "priority": 2,
       "description": "Qwen3.8 Omni Flash is an omni-modal reasoning model from Alibaba, the first Qwen model built around agentic capabilities with native audio-video understanding. It is suited for audio-video analysis and summarization,..."
-    },
-    {
-      "id": "qwen/qwen3.8-flash",
-      "slug": "qwen-qwen3-8-flash",
-      "name": "Qwen3.8 Flash",
-      "providerKey": "qwen",
-      "provider": "Qwen",
-      "openWeight": true,
-      "inputPerM": 0.15,
-      "outputPerM": 0.47,
-      "blendedPerM": 0.23,
-      "contextLength": 1000000,
-      "tier": "budget",
-      "created": 1787773060,
-      "priority": 2,
-      "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and…"
     },
     {
       "id": "x-ai/grok-4.6",
@@ -1190,16 +1190,16 @@
       "title": "GPT-6.3 Astra vs Grok 4.6"
     },
     {
+      "slug": "openai-gpt-6-3-astra-vs-qwen-qwen3-8-flash-next",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "qwen-qwen3-8-flash-next",
+      "title": "GPT-6.3 Astra vs Qwen3.8 Flash Next"
+    },
+    {
       "slug": "openai-gpt-6-3-astra-vs-qwen-qwen4-35b-a3b",
       "modelA": "openai-gpt-6-3-astra",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "GPT-6.3 Astra vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "openai-gpt-6-3-astra-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "openai-gpt-6-3-astra",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "GPT-6.3 Astra vs Qwen4 35B A3B (TEE)"
     },
     {
       "slug": "openai-gpt-6-3-astra-vs-meta-llama-llama-4-maverick",
@@ -1274,16 +1274,16 @@
       "title": "GPT-6.2 Astra Pro vs Grok 4.6"
     },
     {
+      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen3-8-flash-next",
+      "modelA": "openai-gpt-6-2-astra-pro",
+      "modelB": "qwen-qwen3-8-flash-next",
+      "title": "GPT-6.2 Astra Pro vs Qwen3.8 Flash Next"
+    },
+    {
       "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b",
       "modelA": "openai-gpt-6-2-astra-pro",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "openai-gpt-6-2-astra-pro",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B (TEE)"
     },
     {
       "slug": "openai-gpt-6-2-astra-pro-vs-meta-llama-llama-4-maverick",
@@ -1346,16 +1346,16 @@
       "title": "Claude Fable 5.2 vs Grok 4.6"
     },
     {
+      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen3-8-flash-next",
+      "modelA": "anthropic-claude-fable-5-2",
+      "modelB": "qwen-qwen3-8-flash-next",
+      "title": "Claude Fable 5.2 vs Qwen3.8 Flash Next"
+    },
+    {
       "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b",
       "modelA": "anthropic-claude-fable-5-2",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "Claude Fable 5.2 vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "Claude Fable 5.2 vs Qwen4 35B A3B (TEE)"
     },
     {
       "slug": "anthropic-claude-fable-5-2-vs-meta-llama-llama-4-maverick",
@@ -1418,16 +1418,16 @@
       "title": "Claude Mythos 5.2 vs Grok 4.6"
     },
     {
+      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen3-8-flash-next",
+      "modelA": "anthropic-claude-mythos-5-2",
+      "modelB": "qwen-qwen3-8-flash-next",
+      "title": "Claude Mythos 5.2 vs Qwen3.8 Flash Next"
+    },
+    {
       "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b",
       "modelA": "anthropic-claude-mythos-5-2",
       "modelB": "qwen-qwen4-35b-a3b",
       "title": "Claude Mythos 5.2 vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "Claude Mythos 5.2 vs Qwen4 35B A3B (TEE)"
     }
   ]
 }
