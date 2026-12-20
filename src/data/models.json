@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:55:33.409Z",
+  "updatedAt": "2026-12-20T09:58:57.173Z",
   "source": "OpenRouter Public Pricing API",
   "totalRawModels": 479,
   "models": [
@@ -916,22 +916,6 @@
       "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
     },
     {
-      "id": "amazon/ergo-1.0",
-      "slug": "amazon-ergo-1-0",
-      "name": "Amazon Ergo",
-      "providerKey": "amazon",
-      "provider": "Amazon Nova",
-      "openWeight": false,
-      "inputPerM": 0.78,
-      "outputPerM": 2.34,
-      "blendedPerM": 1.17,
-      "contextLength": 1048576,
-      "tier": "balanced",
-      "created": 1796147413,
-      "priority": 3,
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
-    },
-    {
       "id": "amazon/ergo-1.0:tee",
       "slug": "amazon-ergo-1-0-tee",
       "name": "Amazon Ergo (TEE)",
@@ -941,6 +925,22 @@
       "inputPerM": 0.85,
       "outputPerM": 2.65,
       "blendedPerM": 1.3,
+      "contextLength": 1048576,
+      "tier": "balanced",
+      "created": 1796147413,
+      "priority": 3,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights..."
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "slug": "amazon-ergo-1-0",
+      "name": "Amazon Ergo",
+      "providerKey": "amazon",
+      "provider": "Amazon Nova",
+      "openWeight": false,
+      "inputPerM": 1,
+      "outputPerM": 3,
+      "blendedPerM": 1.5,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1796147413,
