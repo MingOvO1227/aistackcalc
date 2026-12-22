@@ -1,8 +1,56 @@
 {
-  "updatedAt": "2026-12-21T11:38:09.814Z",
+  "updatedAt": "2026-12-22T11:12:46.916Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 482,
+  "totalRawModels": 488,
   "models": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "slug": "openai-gpt-6-2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "providerKey": "openai",
+      "provider": "OpenAI",
+      "openWeight": false,
+      "inputPerM": 40,
+      "outputPerM": 200,
+      "blendedPerM": 80,
+      "contextLength": 1050000,
+      "tier": "flagship",
+      "created": 1797888342,
+      "priority": 1,
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited..."
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "slug": "anthropic-claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "providerKey": "anthropic",
+      "provider": "Anthropic",
+      "openWeight": false,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "blendedPerM": 8,
+      "contextLength": 1000000,
+      "tier": "flagship",
+      "created": 1797877359,
+      "priority": 1,
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,..."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "slug": "anthropic-claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "providerKey": "anthropic",
+      "provider": "Anthropic",
+      "openWeight": false,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "blendedPerM": 4,
+      "contextLength": 1000000,
+      "tier": "flagship",
+      "created": 1797877358,
+      "priority": 1,
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent..."
+    },
     {
       "id": "google/gemini-helium",
       "slug": "google-gemini-helium",
@@ -388,22 +436,6 @@
       "description": "GPT-6.1 Sol Pro is the same underlying model as GPT-6.1 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more..."
     },
     {
-      "id": "openai/gpt-6.1-sol",
-      "slug": "openai-gpt-6-1-sol",
-      "name": "GPT-6.1 Sol",
-      "providerKey": "openai",
-      "provider": "OpenAI",
-      "openWeight": false,
-      "inputPerM": 2,
-      "outputPerM": 10,
-      "blendedPerM": 4,
-      "contextLength": 1050000,
-      "tier": "flagship",
-      "created": 1790702882,
-      "priority": 1,
-      "description": "GPT-6.1 Sol is an upgrade to GPT-6 Sol from OpenAI, positioned below the flagship GPT-6 Astra in the GPT-6 series. It is suited for agentic coding, computer use, document-heavy professional..."
-    },
-    {
       "id": "anthropic/claude-sonnet-5.5",
       "slug": "anthropic-claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
@@ -420,22 +452,6 @@
       "description": "Claude Sonnet 5.5 is Anthropic's Sonnet-class model for well-scoped everyday work, succeeding Claude Sonnet 5 as a direct upgrade. It is especially strong at building features, fixing bugs, and producing..."
     },
     {
-      "id": "anthropic/claude-opus-5.5",
-      "slug": "anthropic-claude-opus-5-5",
-      "name": "Claude Opus 5.5",
-      "providerKey": "anthropic",
-      "provider": "Anthropic",
-      "openWeight": false,
-      "inputPerM": 4,
-      "outputPerM": 20,
-      "blendedPerM": 8,
-      "contextLength": 1000000,
-      "tier": "flagship",
-      "created": 1790094732,
-      "priority": 1,
-      "description": "Claude Opus 5.5 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5. It is particularly strong at multi-step changes in large codebases, code..."
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "slug": "deepseek-deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash",
@@ -450,22 +466,6 @@
       "created": 1789021285,
       "priority": 1,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on..."
-    },
-    {
-      "id": "anthropic/claude-fable-5.1",
-      "slug": "anthropic-claude-fable-5-1",
-      "name": "Claude Fable 5.1",
-      "providerKey": "anthropic",
-      "provider": "Anthropic",
-      "openWeight": false,
-      "inputPerM": 10,
-      "outputPerM": 50,
-      "blendedPerM": 20,
-      "contextLength": 1000000,
-      "tier": "flagship",
-      "created": 1788285838,
-      "priority": 1,
-      "description": "Claude Fable 5.1 improves on Claude Fable 5 across the board, with the biggest gains in agentic coding, long-running agentic workflows, and knowledge work: long code refactors, front-end and visual..."
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -980,6 +980,22 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "name": "Kimi K3.1 Pro (TEE)",
+      "providerKey": "moonshotai",
+      "provider": "Moonshot",
+      "openWeight": true,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "blendedPerM": 8,
+      "contextLength": 1048576,
+      "tier": "flagship",
+      "created": 1792778188,
+      "priority": 3,
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D..."
+    },
+    {
       "id": "minimax/minimax-m3.1-flash",
       "slug": "minimax-minimax-m3-1-flash",
       "name": "MiniMax M3.1 Flash",
@@ -1026,22 +1042,6 @@
       "created": 1790102896,
       "priority": 3,
       "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured..."
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "slug": "moonshotai-kimi-k3-tee",
-      "name": "Kimi K3 (TEE)",
-      "providerKey": "moonshotai",
-      "provider": "Moonshot",
-      "openWeight": true,
-      "inputPerM": 1.85,
-      "outputPerM": 9.5,
-      "blendedPerM": 3.76,
-      "contextLength": 1048576,
-      "tier": "balanced",
-      "created": 1784215858,
-      "priority": 3,
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at..."
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -1158,16 +1158,100 @@
   ],
   "comparisons": [
     {
-      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-fable-5-2",
-      "modelA": "openai-gpt-6-3-astra",
-      "modelB": "anthropic-claude-fable-5-2",
-      "title": "GPT-6.3 Astra vs Claude Fable 5.2"
+      "slug": "openai-gpt-6-2-cyber-vs-anthropic-claude-opus-5-6",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "anthropic-claude-opus-5-6",
+      "title": "GPT-6.2 Cyber vs Claude Opus 5.6"
     },
     {
-      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-mythos-5-2",
+      "slug": "openai-gpt-6-2-cyber-vs-anthropic-claude-sonnet-5-6",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "anthropic-claude-sonnet-5-6",
+      "title": "GPT-6.2 Cyber vs Claude Sonnet 5.6"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-google-gemini-helium",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "google-gemini-helium",
+      "title": "GPT-6.2 Cyber vs Gemini Helium"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-google-gemini-nano-banana-3",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "google-gemini-nano-banana-3",
+      "title": "GPT-6.2 Cyber vs Nano Banana 3"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-deepseek-deepseek-v4-1-flash-1214-tee",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "deepseek-deepseek-v4-1-flash-1214-tee",
+      "title": "GPT-6.2 Cyber vs DeepSeek V4.1 Flash 1214 (TEE)"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
+      "title": "GPT-6.2 Cyber vs DeepSeek V4.1 Flash 1017 (TEE)"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-x-ai-grok-4-7",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "x-ai-grok-4-7",
+      "title": "GPT-6.2 Cyber vs Grok 4.7"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-x-ai-grok-4-6",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "x-ai-grok-4-6",
+      "title": "GPT-6.2 Cyber vs Grok 4.6"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-qwen-qwen4-35b-a3b",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "qwen-qwen4-35b-a3b",
+      "title": "GPT-6.2 Cyber vs Qwen4 35B A3B"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "qwen-qwen4-35b-a3b-tee",
+      "title": "GPT-6.2 Cyber vs Qwen4 35B A3B (TEE)"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-meta-llama-llama-4-maverick",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "meta-llama-llama-4-maverick",
+      "title": "GPT-6.2 Cyber vs Llama 4 Maverick"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-meta-llama-llama-4-scout",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "meta-llama-llama-4-scout",
+      "title": "GPT-6.2 Cyber vs Llama 4 Scout"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-mistralai-mistral-5-nano",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "mistralai-mistral-5-nano",
+      "title": "GPT-6.2 Cyber vs Mistral 5 Nano"
+    },
+    {
+      "slug": "openai-gpt-6-2-cyber-vs-mistralai-mistral-5-flash",
+      "modelA": "openai-gpt-6-2-cyber",
+      "modelB": "mistralai-mistral-5-flash",
+      "title": "GPT-6.2 Cyber vs Mistral 5 Flash"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-opus-5-6",
       "modelA": "openai-gpt-6-3-astra",
-      "modelB": "anthropic-claude-mythos-5-2",
-      "title": "GPT-6.3 Astra vs Claude Mythos 5.2"
+      "modelB": "anthropic-claude-opus-5-6",
+      "title": "GPT-6.3 Astra vs Claude Opus 5.6"
+    },
+    {
+      "slug": "openai-gpt-6-3-astra-vs-anthropic-claude-sonnet-5-6",
+      "modelA": "openai-gpt-6-3-astra",
+      "modelB": "anthropic-claude-sonnet-5-6",
+      "title": "GPT-6.3 Astra vs Claude Sonnet 5.6"
     },
     {
       "slug": "openai-gpt-6-3-astra-vs-google-gemini-helium",
@@ -1242,208 +1326,124 @@
       "title": "GPT-6.3 Astra vs Mistral 5 Flash"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-anthropic-claude-fable-5-2",
-      "modelA": "openai-gpt-6-2-astra-pro",
-      "modelB": "anthropic-claude-fable-5-2",
-      "title": "GPT-6.2 Astra Pro vs Claude Fable 5.2"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-pro-vs-anthropic-claude-mythos-5-2",
-      "modelA": "openai-gpt-6-2-astra-pro",
-      "modelB": "anthropic-claude-mythos-5-2",
-      "title": "GPT-6.2 Astra Pro vs Claude Mythos 5.2"
-    },
-    {
-      "slug": "openai-gpt-6-2-astra-pro-vs-google-gemini-helium",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-google-gemini-helium",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "google-gemini-helium",
-      "title": "GPT-6.2 Astra Pro vs Gemini Helium"
+      "title": "Claude Opus 5.6 vs Gemini Helium"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-google-gemini-nano-banana-3",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-google-gemini-nano-banana-3",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "google-gemini-nano-banana-3",
-      "title": "GPT-6.2 Astra Pro vs Nano Banana 3"
+      "title": "Claude Opus 5.6 vs Nano Banana 3"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-deepseek-deepseek-v4-1-flash-1214-tee",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1214-tee",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "deepseek-deepseek-v4-1-flash-1214-tee",
-      "title": "GPT-6.2 Astra Pro vs DeepSeek V4.1 Flash 1214 (TEE)"
+      "title": "Claude Opus 5.6 vs DeepSeek V4.1 Flash 1214 (TEE)"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-deepseek-deepseek-v4-1-flash-1017-tee",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "title": "GPT-6.2 Astra Pro vs DeepSeek V4.1 Flash 1017 (TEE)"
+      "title": "Claude Opus 5.6 vs DeepSeek V4.1 Flash 1017 (TEE)"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-x-ai-grok-4-7",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-x-ai-grok-4-7",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "x-ai-grok-4-7",
-      "title": "GPT-6.2 Astra Pro vs Grok 4.7"
+      "title": "Claude Opus 5.6 vs Grok 4.7"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-x-ai-grok-4-6",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-x-ai-grok-4-6",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "x-ai-grok-4-6",
-      "title": "GPT-6.2 Astra Pro vs Grok 4.6"
+      "title": "Claude Opus 5.6 vs Grok 4.6"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-qwen-qwen4-35b-a3b",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "qwen-qwen4-35b-a3b",
-      "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B"
+      "title": "Claude Opus 5.6 vs Qwen4 35B A3B"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "GPT-6.2 Astra Pro vs Qwen4 35B A3B (TEE)"
+      "title": "Claude Opus 5.6 vs Qwen4 35B A3B (TEE)"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-meta-llama-llama-4-maverick",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-meta-llama-llama-4-maverick",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "meta-llama-llama-4-maverick",
-      "title": "GPT-6.2 Astra Pro vs Llama 4 Maverick"
+      "title": "Claude Opus 5.6 vs Llama 4 Maverick"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-meta-llama-llama-4-scout",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-meta-llama-llama-4-scout",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "meta-llama-llama-4-scout",
-      "title": "GPT-6.2 Astra Pro vs Llama 4 Scout"
+      "title": "Claude Opus 5.6 vs Llama 4 Scout"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-mistralai-mistral-5-nano",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-mistralai-mistral-5-nano",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "mistralai-mistral-5-nano",
-      "title": "GPT-6.2 Astra Pro vs Mistral 5 Nano"
+      "title": "Claude Opus 5.6 vs Mistral 5 Nano"
     },
     {
-      "slug": "openai-gpt-6-2-astra-pro-vs-mistralai-mistral-5-flash",
-      "modelA": "openai-gpt-6-2-astra-pro",
+      "slug": "anthropic-claude-opus-5-6-vs-mistralai-mistral-5-flash",
+      "modelA": "anthropic-claude-opus-5-6",
       "modelB": "mistralai-mistral-5-flash",
-      "title": "GPT-6.2 Astra Pro vs Mistral 5 Flash"
+      "title": "Claude Opus 5.6 vs Mistral 5 Flash"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-google-gemini-helium",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-google-gemini-helium",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "google-gemini-helium",
-      "title": "Claude Fable 5.2 vs Gemini Helium"
+      "title": "Claude Sonnet 5.6 vs Gemini Helium"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-google-gemini-nano-banana-3",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-google-gemini-nano-banana-3",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "google-gemini-nano-banana-3",
-      "title": "Claude Fable 5.2 vs Nano Banana 3"
+      "title": "Claude Sonnet 5.6 vs Nano Banana 3"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-deepseek-deepseek-v4-1-flash-1214-tee",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-deepseek-deepseek-v4-1-flash-1214-tee",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "deepseek-deepseek-v4-1-flash-1214-tee",
-      "title": "Claude Fable 5.2 vs DeepSeek V4.1 Flash 1214 (TEE)"
+      "title": "Claude Sonnet 5.6 vs DeepSeek V4.1 Flash 1214 (TEE)"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-deepseek-deepseek-v4-1-flash-1017-tee",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-deepseek-deepseek-v4-1-flash-1017-tee",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "title": "Claude Fable 5.2 vs DeepSeek V4.1 Flash 1017 (TEE)"
+      "title": "Claude Sonnet 5.6 vs DeepSeek V4.1 Flash 1017 (TEE)"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-x-ai-grok-4-7",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-x-ai-grok-4-7",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "x-ai-grok-4-7",
-      "title": "Claude Fable 5.2 vs Grok 4.7"
+      "title": "Claude Sonnet 5.6 vs Grok 4.7"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-x-ai-grok-4-6",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-x-ai-grok-4-6",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "x-ai-grok-4-6",
-      "title": "Claude Fable 5.2 vs Grok 4.6"
+      "title": "Claude Sonnet 5.6 vs Grok 4.6"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-qwen-qwen4-35b-a3b",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "qwen-qwen4-35b-a3b",
-      "title": "Claude Fable 5.2 vs Qwen4 35B A3B"
+      "title": "Claude Sonnet 5.6 vs Qwen4 35B A3B"
     },
     {
-      "slug": "anthropic-claude-fable-5-2-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "anthropic-claude-fable-5-2",
+      "slug": "anthropic-claude-sonnet-5-6-vs-qwen-qwen4-35b-a3b-tee",
+      "modelA": "anthropic-claude-sonnet-5-6",
       "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "Claude Fable 5.2 vs Qwen4 35B A3B (TEE)"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-meta-llama-llama-4-maverick",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "meta-llama-llama-4-maverick",
-      "title": "Claude Fable 5.2 vs Llama 4 Maverick"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-meta-llama-llama-4-scout",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "meta-llama-llama-4-scout",
-      "title": "Claude Fable 5.2 vs Llama 4 Scout"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-mistralai-mistral-5-nano",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "mistralai-mistral-5-nano",
-      "title": "Claude Fable 5.2 vs Mistral 5 Nano"
-    },
-    {
-      "slug": "anthropic-claude-fable-5-2-vs-mistralai-mistral-5-flash",
-      "modelA": "anthropic-claude-fable-5-2",
-      "modelB": "mistralai-mistral-5-flash",
-      "title": "Claude Fable 5.2 vs Mistral 5 Flash"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-google-gemini-helium",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "google-gemini-helium",
-      "title": "Claude Mythos 5.2 vs Gemini Helium"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-google-gemini-nano-banana-3",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "google-gemini-nano-banana-3",
-      "title": "Claude Mythos 5.2 vs Nano Banana 3"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-deepseek-deepseek-v4-1-flash-1214-tee",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "deepseek-deepseek-v4-1-flash-1214-tee",
-      "title": "Claude Mythos 5.2 vs DeepSeek V4.1 Flash 1214 (TEE)"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-deepseek-deepseek-v4-1-flash-1017-tee",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "deepseek-deepseek-v4-1-flash-1017-tee",
-      "title": "Claude Mythos 5.2 vs DeepSeek V4.1 Flash 1017 (TEE)"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-x-ai-grok-4-7",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "x-ai-grok-4-7",
-      "title": "Claude Mythos 5.2 vs Grok 4.7"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-x-ai-grok-4-6",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "x-ai-grok-4-6",
-      "title": "Claude Mythos 5.2 vs Grok 4.6"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "qwen-qwen4-35b-a3b",
-      "title": "Claude Mythos 5.2 vs Qwen4 35B A3B"
-    },
-    {
-      "slug": "anthropic-claude-mythos-5-2-vs-qwen-qwen4-35b-a3b-tee",
-      "modelA": "anthropic-claude-mythos-5-2",
-      "modelB": "qwen-qwen4-35b-a3b-tee",
-      "title": "Claude Mythos 5.2 vs Qwen4 35B A3B (TEE)"
+      "title": "Claude Sonnet 5.6 vs Qwen4 35B A3B (TEE)"
     }
   ]
 }
