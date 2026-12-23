@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:12:46.916Z",
+  "updatedAt": "2026-12-23T11:16:51.808Z",
   "source": "OpenRouter Public Pricing API",
   "totalRawModels": 488,
   "models": [
@@ -970,9 +970,9 @@
       "providerKey": "moonshotai",
       "provider": "Moonshot",
       "openWeight": true,
-      "inputPerM": 0.23,
-      "outputPerM": 8.99,
-      "blendedPerM": 2.42,
+      "inputPerM": 0.3,
+      "outputPerM": 8,
+      "blendedPerM": 2.23,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1792778188,
