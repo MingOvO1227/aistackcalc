@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T11:16:24.645Z",
+  "updatedAt": "2026-12-25T11:24:54.973Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 490,
+  "totalRawModels": 489,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -491,8 +491,8 @@
       "provider": "DeepSeek",
       "openWeight": true,
       "inputPerM": 0.89,
-      "outputPerM": 1.5,
-      "blendedPerM": 1.04,
+      "outputPerM": 1.51,
+      "blendedPerM": 1.05,
       "contextLength": 1048576,
       "tier": "balanced",
       "created": 1777000679,
