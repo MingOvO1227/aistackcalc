@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T11:24:54.973Z",
+  "updatedAt": "2026-12-26T10:52:32.261Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 489,
+  "totalRawModels": 491,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -458,9 +458,9 @@
       "providerKey": "deepseek",
       "provider": "DeepSeek",
       "openWeight": true,
-      "inputPerM": 0.13,
-      "outputPerM": 0.59,
-      "blendedPerM": 0.245,
+      "inputPerM": 0.05,
+      "outputPerM": 0.24,
+      "blendedPerM": 0.098,
       "contextLength": 1048576,
       "tier": "budget",
       "created": 1789021285,
@@ -884,6 +884,22 @@
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong..."
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "slug": "moonshotai-kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "providerKey": "moonshotai",
+      "provider": "Moonshot",
+      "openWeight": true,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
+      "blendedPerM": 0.525,
+      "contextLength": 1048576,
+      "tier": "budget",
+      "created": 1798207066,
+      "priority": 3,
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work..."
+    },
+    {
       "id": "minimax/minimax-m4",
       "slug": "minimax-minimax-m4",
       "name": "MiniMax M4",
@@ -1042,22 +1058,6 @@
       "created": 1790102896,
       "priority": 3,
       "description": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool schemas, structured..."
-    },
-    {
-      "id": "moonshotai/kimi-k3",
-      "slug": "moonshotai-kimi-k3",
-      "name": "Kimi K3",
-      "providerKey": "moonshotai",
-      "provider": "Moonshot",
-      "openWeight": true,
-      "inputPerM": 0.192,
-      "outputPerM": 15.9,
-      "blendedPerM": 4.12,
-      "contextLength": 1048576,
-      "tier": "flagship",
-      "created": 1784215858,
-      "priority": 3,
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at..."
     },
     {
       "id": "minimax/minimax-m3",
