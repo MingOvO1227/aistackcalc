@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T12:54:31.991Z",
+  "updatedAt": "2026-12-29T12:10:16.611Z",
   "source": "OpenRouter Public Pricing API",
-  "totalRawModels": 496,
+  "totalRawModels": 491,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
